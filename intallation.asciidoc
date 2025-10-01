@@ -1,0 +1,8 @@
+= first steps
+
+clone this repo
+
+[source,fish]
+```
+git clone 
+```
