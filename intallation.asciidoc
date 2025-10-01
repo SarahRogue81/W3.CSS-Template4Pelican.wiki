@@ -1,8 +1,15 @@
 = first steps
 
-clone this repo
+this is a theme for the link:https://getpelican.com/[Pelican site generator]
+
+as such, Pelican needs to be installed first
+
+once installed, a theme can be used, like this one
 
 [source,fish]
 ```
+cd <pelican site folder>
+mkdir replit
+cd replit
 git clone 
 ```
