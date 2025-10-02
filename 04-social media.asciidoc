@@ -1,0 +1,5 @@
+= social media
+
+the following https://fontawesome.com/[Font Awesome 7] fonts are used for social media:
+
+    * [.blue]image:https://sarah-rogue.me/theme/assets/fontawesome/bluesky.svg[BlueSky]
