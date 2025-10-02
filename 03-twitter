@@ -1,0 +1,33 @@
+= twitter
+
+the W3.CSS-Template4Pelican theme always makes Twitter Cards
+
+== configuring
+
+the following `pelicanconf.py` file variables can have the following variables to configure the Twitter Card generated
+
+    * TWITTER_CARD_VALUE    (*default*: 'summary')
+    * TWITTER_USERNAME
+
+the `TWITTER_CARD_VALUE` sets the card to either 'summary', 'summary_large_image', 'app', or 'player'
+
+the `TWITTER_USERNAME` is very usefull as it can be used to set your Twiter social media URL as follows:
+
+[source,python]
+```
+TWITTER_USERNAME = 'SarahRogue81'
+# Social widget
+SOCIAL = (
+    ...
+    ('twitter', f'https://x.com/{TWITTER_USERNAME}'),
+    ...
+)
+```
+
+for your main indexes, `TWITTER_USERNAME` is used for the content creator
+
+each article can have a `twitter_username` property for the creator of the article
+
+by default, `TWITTER_USERNAME` is used
+
+but if you have articles written by guests on Twitter, you can use the article's `twitter_username` property to give them credit where credit is due
