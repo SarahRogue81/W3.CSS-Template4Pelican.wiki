@@ -8,17 +8,20 @@ https://www.w3schools.com/w3css/default.asp[W3.CSS] uses Material Design and off
 
 the entire https://w3schools.com/ website uses W3.CSS for the UI
 
+== also
+
+this is an article only theme. what i mean by that is that there is zero link:https://jinja.palletsprojects.com/en/stable/[Jinja2] code in the theme's templates to display pages
+
 == Pelican config variables
 
 the standard Pelican config variables are supported:
 
-    * ARTICLE_SAVE_AS
-    * ARTICLE_URL
     * AUTHOR
     * AUTHOR_FEED_ATOM
     * AUTHOR_FEED_ATOM_URL
     * CATEGORY_FEED_ATOM
     * CATEGORY_FEED_ATOM_URL
+    * DEFAULT_PAGINATION
     * FEED_ALL_ATOM
     * FEED_ALL_ATOM_URL
     * FEED_DOMAIN
@@ -27,20 +30,21 @@ the standard Pelican config variables are supported:
 
 the following https://github.com/getpelican/pelican/tree/main/pelican/themes/notmyidea/[`notmyidea`] config variables are supported:
 
-    * DISQUS_SHORTNAME
-    * GOOGLE_ANALYTICS
     * LINKS
     * SOCIAL
 
-the https://www.w3schools.com/w3css/w3css_templates.asp[W3 Blog Template] part of this theme uses the following config variables:
+the W3 Blog Template part of this theme uses the following config variables:
 
-    * AVATAR_IMAGE
     * AVATAR_MESSAGE
-    * CURRENT_YEAR
-    * LICENSE
-    * ROBOTS_CONTENT
+    * CURRENT_YEAR          (*default*: 2025)
+    * HIDE_AUTHORS          (*default*: False)
+    * LICENSE               (*default*: 'Attribution 4.0 International')
+    * LICENSE_URL           (*default*: 'https://creativecommons.org/licenses/by/4.0/')
+    * META_DESCRIPTION
+    * OVERRIDE_CSS
+    * ROBOTS_CONTENT        (*default*: 'noindex, nofollow')
     * SITESUBTITLE
-    * SOCIAL_WIDGET_NAME
+    * SOCIAL_CARD_NAME      (*default*: 'social')
 
 my https://github.com/SarahRogue81/Pelican-Website/blob/main/pelicanconf.py[`pelicanconf.py`] and https://github.com/SarahRogue81/Pelican-Website/blob/main/publishconf.py[`publishconf.py`] files can be used to get a feel for how to use this
 
@@ -50,26 +54,12 @@ the https://github.com/SarahRogue81/W3.CSS-Template4Pelican[W3.CSS-Template4Peli
 
 == Pelican pagination
 
-this theme does support Pelican pagination config variables
+this theme does pagination, if setup
 
 == search engine optimization (SEO)
 
-summaries are listed as descriptions and ROBOTS_CONTENT can be set to index and follow
+summaries are listed as descriptions and ROBOTS_CONTENT can be set to index and/or follow
 
 adding a `robots.txt` file is a good idea as well
 
 be sure and install the https://github.com/pelican-plugins/sitemap/[sitemap] plugin and configure accordingly
-
-== installation
-
-issue the following command to install:
-
-```
-pelican-themes -i path/W3.CSS-Template4Pelican
-```
-
-and then, in `pwlicanconf.py`
-
-```
-THEME = 'W3.CSS-Template4Pelican'
-```
