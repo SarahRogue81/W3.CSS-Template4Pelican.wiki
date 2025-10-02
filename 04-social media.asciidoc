@@ -2,4 +2,24 @@
 
 the following https://fontawesome.com/[Font Awesome 7] fonts are used for social media:
 
-    * [.blue]image:https://sarah-rogue.me/theme/assets/fontawesome/bluesky.svg[BlueSky]
+    * Bluesky
+    * Discord
+    * Facebook
+    * GitHub
+    * Instagram
+    * LinkedIn
+    * Pandora
+    * Pinterest
+    * Reddit
+    * Threads
+    * TikTok
+    * Twitter
+    * YouTube
+
+there is also an Atom icon, which is actually an RSS Feed icon (because Font Awesome didn't have any fonts of atoms) that is used when using Atom feeds on a public website
+
+== social media card name
+
+the social media icons are displayed in a card
+
+you can change the name of the card using the `SOCIAL_CARD_NAME` variable in your `pelicanconf.py` file. it defaults to 'social'
