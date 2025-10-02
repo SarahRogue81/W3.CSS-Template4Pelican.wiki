@@ -10,7 +10,7 @@ the entire https://w3schools.com/ website uses W3.CSS for the UI
 
 == also
 
-this is an article only theme. what i mean by that is that there is zero link:https://jinja.palletsprojects.com/en/stable/[Jinja2] code in the theme's templates to display pages
+this is an article only theme. what i mean by that is that there is zero link:https://jinja.palletsprojects.com/en/stable/[Jinja2] code in the theme to display pages
 
 == Pelican config variables
 
